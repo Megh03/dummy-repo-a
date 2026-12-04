@@ -1,0 +1,17 @@
+name: checks
+on:
+  push:
+    branches: [check-run-filter-test]
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo lint
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo unit
+  integration-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo integration-tests
